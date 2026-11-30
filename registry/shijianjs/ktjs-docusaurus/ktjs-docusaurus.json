@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-docusaurus",
+  "module": "ktjs-docusaurus",
+  "version": "3.10.2-kt.3",
+  "release": "release-3",
+  "coordinate": "io.github.shijianjs:ktjs-docusaurus:3.10.2-kt.3",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-docusaurus/releases/download/release-3/ktjs-docusaurus-3.10.2-kt.3.tar.xz",
+    "sha256": "3d61320fb957591944be1b7161cc6eb9e9e0a3a2d1750eff14446dc8c0c77117"
+  }
+}
