@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-dom-kit",
+  "module": "ktjs-wrapper-kit-js",
+  "version": "0.1.0",
+  "release": "release-2",
+  "coordinate": "io.github.shijianjs:ktjs-wrapper-kit-js:0.1.0",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-dom-kit/releases/download/release-2/ktjs-wrapper-kit-js-0.1.0.tar.xz",
+    "sha256": "46272dbf97b36ca174c6f7ea20c531127f736473a7afbef99d599c9fe007986b"
+  }
+}
