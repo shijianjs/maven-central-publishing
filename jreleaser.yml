@@ -73,3 +73,9 @@ deploy:
           - groupId: io.github.shijianjs
             artifactId: ktjs-dom-kit-js
             jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-wrapper-kit-js
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-demo-kit-js
+            jar: false
