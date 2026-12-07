@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-dom-kit",
+  "module": "ktjs-dom-kit",
+  "version": "0.3.0",
+  "release": "release-4",
+  "coordinate": "io.github.shijianjs:ktjs-dom-kit:0.3.0",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-dom-kit/releases/download/release-4/ktjs-dom-kit-0.3.0.tar.xz",
+    "sha256": "29c8227f4db6ba1b3db9c598f556b72a7917c140d71437da14b7f397af894d1d"
+  }
+}
