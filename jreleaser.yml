@@ -40,8 +40,10 @@ deploy:
         # Central validates the POM again on upload.
         verifyPom: false
         # JReleaser treats every packaging other than pom/aar/war/zip as requiring a `.jar`, which a
-        # klib coordinate does not have. `jar: false` is the only switch for it and it matches by
-        # exact artifactId, so every `*-js` coordinate of every producer must be listed here.
+        # klib coordinate does not have; since Kotlin 2.5 the root coordinate of a KMP module ships
+        # a `.kar.xz` archive and declares `<packaging>kar.xz</packaging>`, so it needs the same
+        # switch. `jar: false` matches by exact artifactId, so every root or `*-js` coordinate of
+        # every producer must be listed here.
         artifactOverrides:
           - groupId: io.github.shijianjs
             artifactId: ktjs-iconify-types-js
@@ -78,4 +80,109 @@ deploy:
             jar: false
           - groupId: io.github.shijianjs
             artifactId: ktjs-demo-kit-js
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: kmp-echarts-json
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: kmp-reflect-core
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-aggrid
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-anime
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-anser
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-apache-arrow
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-bpmn
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-demo-kit
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-dockview
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-docusaurus
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-docusaurus-kit
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-dom-kit
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-duckdb-node-neo
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-duckdb-wasm
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-echarts
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-echarts-gl
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-fullcalendar
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-gridstack
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-gsap
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-iconify-icon
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-iconify-tools
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-iconify-types
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-iconify-utils
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-logic-flow
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-mermaid
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-monaco-editor
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-oop-react
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-photoswipe
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-sortable
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-tiptap
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-vaadin-web-components
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-vtable
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-wrapper-kit
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-wrapper-template-core
+            jar: false
+          - groupId: io.github.shijianjs
+            artifactId: ktjs-xterm
             jar: false
