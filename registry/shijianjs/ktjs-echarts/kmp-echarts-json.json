@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-echarts",
+  "module": "kmp-echarts-json",
+  "version": "6.1.0-kt.1",
+  "release": "release-3",
+  "coordinate": "io.github.shijianjs:kmp-echarts-json:6.1.0-kt.1",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-echarts/releases/download/release-3/kmp-echarts-json-6.1.0-kt.1.tar.xz",
+    "sha256": "363844632ddd2c4468f90548336308a0c853bdc4d30cf4047182a5343eb3a74c"
+  }
+}
