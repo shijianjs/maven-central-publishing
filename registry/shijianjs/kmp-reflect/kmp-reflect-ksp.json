@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/kmp-reflect",
+  "module": "kmp-reflect-ksp",
+  "version": "0.1.0",
+  "release": "release-1",
+  "coordinate": "io.github.shijianjs:kmp-reflect-ksp:0.1.0",
+  "archive": {
+    "url": "https://github.com/shijianjs/kmp-reflect/releases/download/release-1/kmp-reflect-ksp-0.1.0.tar.xz",
+    "sha256": "2713cfc0970b99a7aad2d6327988f00d6a83abb2a59cbb24cea9302e8dd4fec2"
+  }
+}
