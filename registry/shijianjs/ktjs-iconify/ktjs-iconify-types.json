@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-iconify",
+  "module": "ktjs-iconify-types",
+  "version": "2.0.0-kt.7",
+  "release": "release-1",
+  "coordinate": "io.github.shijianjs:ktjs-iconify-types:2.0.0-kt.7",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-iconify/releases/download/release-1/ktjs-iconify-types-2.0.0-kt.7.tar.xz",
+    "sha256": "0328944d3dcc78317ef9d586d54d4edf09dd1471a52c1c6edea106a4193ccd12"
+  }
+}
