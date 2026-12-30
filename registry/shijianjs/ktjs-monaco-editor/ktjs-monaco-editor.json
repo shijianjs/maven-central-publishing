@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-monaco-editor",
+  "module": "ktjs-monaco-editor",
+  "version": "0.58.0-kt.1",
+  "release": "release-1",
+  "coordinate": "io.github.shijianjs:ktjs-monaco-editor:0.58.0-kt.1",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-monaco-editor/releases/download/release-1/ktjs-monaco-editor-0.58.0-kt.1.tar.xz",
+    "sha256": "a554e93ed907c07beaf3060f9e8978f36915e39e05e6618c104b0d7526e42cd2"
+  }
+}
