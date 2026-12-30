@@ -85,6 +85,9 @@ deploy:
             artifactId: kmp-echarts-json
             jar: false
           - groupId: io.github.shijianjs
+            artifactId: kmp-hutool-core
+            jar: false
+          - groupId: io.github.shijianjs
             artifactId: kmp-reflect-core
             jar: false
           - groupId: io.github.shijianjs
