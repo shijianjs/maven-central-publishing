@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-vtable",
+  "module": "ktjs-vtable",
+  "version": "1.26.9-kt.1",
+  "release": "release-1",
+  "coordinate": "io.github.shijianjs:ktjs-vtable:1.26.9-kt.1",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-vtable/releases/download/release-1/ktjs-vtable-1.26.9-kt.1.tar.xz",
+    "sha256": "b454346a9b0304065c1aabed6815546d0558c4f21dffe4647dc66bd69f5285fd"
+  }
+}
