@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-logic-flow",
+  "module": "ktjs-logic-flow-extension",
+  "version": "2.3.1-kt.1",
+  "release": "release-1",
+  "coordinate": "io.github.shijianjs:ktjs-logic-flow-extension:2.3.1-kt.1",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-logic-flow/releases/download/release-1/ktjs-logic-flow-extension-2.3.1-kt.1.tar.xz",
+    "sha256": "eeec0339c3f24adbe86a255f116cd732ef8742c3d5789b13036cf69544c44b6e"
+  }
+}
