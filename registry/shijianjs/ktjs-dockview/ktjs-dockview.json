@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-dockview",
+  "module": "ktjs-dockview",
+  "version": "8.11.1-kt.1",
+  "release": "release-1",
+  "coordinate": "io.github.shijianjs:ktjs-dockview:8.11.1-kt.1",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-dockview/releases/download/release-1/ktjs-dockview-8.11.1-kt.1.tar.xz",
+    "sha256": "7f2d746a101a6897b847909ee417c47d61896e35af562594db05d35109909ee7"
+  }
+}
