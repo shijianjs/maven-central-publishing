@@ -157,6 +157,9 @@ deploy:
             artifactId: ktjs-logic-flow
             jar: false
           - groupId: io.github.shijianjs
+            artifactId: ktjs-logic-flow-extension
+            jar: false
+          - groupId: io.github.shijianjs
             artifactId: ktjs-mermaid
             jar: false
           - groupId: io.github.shijianjs
