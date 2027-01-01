@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-photoswipe",
+  "module": "ktjs-photoswipe",
+  "version": "5.4.4-kt.1",
+  "release": "release-1",
+  "coordinate": "io.github.shijianjs:ktjs-photoswipe:5.4.4-kt.1",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-photoswipe/releases/download/release-1/ktjs-photoswipe-5.4.4-kt.1.tar.xz",
+    "sha256": "7c24cc6f40faa0a00339f9e83b693159a00549b54c867732c0c6448722fe34fd"
+  }
+}
