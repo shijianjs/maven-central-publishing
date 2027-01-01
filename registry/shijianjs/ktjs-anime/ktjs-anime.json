@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "project": "shijianjs/ktjs-anime",
+  "module": "ktjs-anime",
+  "version": "5.1.0-kt.1",
+  "release": "release-1",
+  "coordinate": "io.github.shijianjs:ktjs-anime:5.1.0-kt.1",
+  "archive": {
+    "url": "https://github.com/shijianjs/ktjs-anime/releases/download/release-1/ktjs-anime-5.1.0-kt.1.tar.xz",
+    "sha256": "b7a34148c3b8e2be01b72ad01080591c6c69e7b6b59eaa37cb8b770918e53ac7"
+  }
+}
